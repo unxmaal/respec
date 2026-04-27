@@ -1,0 +1,5 @@
+# Built-in defaults applied to every respec run.
+# Deliberately empty by default — projects supply their own via --rules-dir.
+glossary: {}
+must_cite: []
+redaction_extra: []
